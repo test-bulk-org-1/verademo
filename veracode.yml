@@ -1,4 +1,0 @@
-actions:
-  veracode_sca_scan:
-    build:
-      runs_on: vc-test-repo-sca
