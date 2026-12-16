@@ -1,4 +1,0 @@
-veracode_static_scan:
-  policy: x
-veracode_iac_secrets_scan:
-  profile: "test-bulk-org-1/verademo"  # existing profile
