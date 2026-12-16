@@ -1,2 +1,4 @@
 veracode_static_scan:
   profile: bulk-probe-static
+veracode_iac_secrets_scan:
+  profile: bulk-probe-iac
